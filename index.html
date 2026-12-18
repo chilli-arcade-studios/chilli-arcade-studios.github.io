@@ -2,49 +2,74 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Chilli Arcade Studios — Privacy Policy</title>
+<title>Chilli Arcade Studios</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Chilli Arcade Studios makes small arcade games for Android: Topple, Tube Sort, Blob Smash, Zippy Dash, Star Defender, Brick Wreck and Lumina.">
 <style>
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-         max-width: 720px; margin: 40px auto; padding: 0 20px; color: #222; line-height: 1.55; }
-  h1 { font-size: 28px; }
-  h2 { margin-top: 28px; font-size: 20px; }
-  a { color: #6C5CE7; }
-  code { background: #f3f3f5; padding: 1px 5px; border-radius: 4px; }
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; color: #EEF0FF; line-height: 1.5;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #120E2A;
+    background-image: radial-gradient(ellipse at 20% 0%, #3A2A7A 0%, transparent 55%),
+                      radial-gradient(ellipse at 90% 30%, #1D4D6B 0%, transparent 50%),
+                      radial-gradient(ellipse at 50% 100%, #5A2350 0%, transparent 55%);
+    background-attachment: fixed;
+  }
+  main { max-width: 880px; margin: 0 auto; padding: 56px 20px 40px; }
+  header { text-align: center; margin-bottom: 40px; }
+  h1 {
+    margin: 0; font-size: clamp(30px, 7vw, 48px); letter-spacing: 0.06em; font-weight: 800;
+    background: linear-gradient(90deg, #5BD8FF, #B38CFF 50%, #FF7BC2);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  header p { margin: 10px 0 0; color: #B9BCE0; font-size: 18px; }
+  .games { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr)); gap: 16px; }
+  .game {
+    display: flex; gap: 14px; align-items: center; padding: 14px;
+    background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 18px;
+  }
+  .game img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
+  .game div { min-width: 0; }
+  .game h2 { margin: 0 0 4px; font-size: 17px; }
+  .game p { margin: 0; color: #B9BCE0; font-size: 14px; }
+  .soon { text-align: center; color: #B9BCE0; margin: 28px 0 0; }
+  footer { text-align: center; margin-top: 44px; color: #9A9DC4; font-size: 14px; }
+  footer a { color: #8FD3FF; }
 </style>
 </head>
 <body>
-<h1>Privacy Policy — Chilli Arcade Studios</h1>
-<p><strong>Effective:</strong> 9 December 2026. Applies to the Android and iOS apps <em>Topple</em>, <em>Tube Sort</em>, <em>Blob Smash</em>, <em>Zippy Dash</em>, <em>Star Defender</em>, <em>Brick Wreck</em> and <em>Lumina</em> (the "Apps").</p>
+<main>
+  <header>
+    <h1>CHILLI ARCADE STUDIOS</h1>
+    <p>Small arcade games made for one thumb and a coffee break.</p>
+  </header>
 
-<h2>1. Data we collect from you directly</h2>
-<p>None. The Apps do not require an account and do not collect names, emails, phone numbers, photos, contacts, or device location. If you choose to type a player name for a high-score table, it is kept only on your device (see section 2).</p>
+  <section class="games" aria-label="Our games">
+    <article class="game"><img src="icons/topple.png" alt="Topple icon">
+      <div><h2>Topple</h2><p>Tap to drop, stack perfectly and climb your tower from the city to deep space.</p></div></article>
+    <article class="game"><img src="icons/tube-sort.png" alt="Tube Sort icon">
+      <div><h2>Tube Sort</h2><p>Pour, sort and solve: a calm color puzzle with endless solvable levels.</p></div></article>
+    <article class="game"><img src="icons/blob-smash.png" alt="Blob Smash icon">
+      <div><h2>Blob Smash</h2><p>Tap groups of glossy blobs, build specials and smash through every level.</p></div></article>
+    <article class="game"><img src="icons/zippy-dash.png" alt="Zippy Dash icon">
+      <div><h2>Zippy Dash</h2><p>Hold to jump higher, double jump, slide and dash through six runner stages.</p></div></article>
+    <article class="game"><img src="icons/star-defender.png" alt="Star Defender icon">
+      <div><h2>Star Defender</h2><p>Drag to fly, auto-fire and beat 3 bosses in a 12-level pocket space shooter.</p></div></article>
+    <article class="game"><img src="icons/brick-wreck.png" alt="Brick Wreck icon">
+      <div><h2>Brick Wreck</h2><p>Aim, bounce and blast through 24 hand-made brick breaker levels.</p></div></article>
+    <article class="game"><img src="icons/lumina.png" alt="Lumina icon">
+      <div><h2>Lumina</h2><p>Drag glowing gem blocks onto the board, clear lines and chain big combos.</p></div></article>
+  </section>
 
-<h2>2. Data stored on your device</h2>
-<p>Each App stores gameplay state (high scores and the local high-score table, the player name you typed for it, levels and stars, gems, missions, themes and settings) locally on your device using the platform's standard preferences storage. This data never leaves your device and is removed when you uninstall the App. Gems are an in-game reward only; they cannot be bought or exchanged for money.</p>
+  <p class="soon">Coming soon to Google Play.</p>
 
-<h2>3. Advertising</h2>
-<p>The Apps display ads provided by Google AdMob. AdMob may collect certain device information (advertising ID, IP address, general location derived from IP, device model, OS version) to serve relevant ads. Google's AdMob privacy practices are described at <a href="https://policies.google.com/technologies/ads">https://policies.google.com/technologies/ads</a>.</p>
-<p>You can reset or opt out of personalized advertising at any time: on Android in <strong>Settings → Privacy → Ads</strong>; on iOS, the App asks for permission before using your device's advertising identifier, and you can change that later in <strong>Settings → Privacy &amp; Security → Tracking</strong>.</p>
-
-<h2>4. Children</h2>
-<p>The Apps are not directed at children under the age of 13 and we do not knowingly collect data from children. Ads are configured to comply with Google's Designed for Families policy where applicable.</p>
-
-<h2>5. Permissions</h2>
-<p>On Android the Apps themselves declare only these permissions:</p>
-<ul>
-  <li><code>INTERNET</code> — required to load ads.</li>
-  <li><code>ACCESS_NETWORK_STATE</code> — required by the ads SDK.</li>
-</ul>
-<p>The Google Mobile Ads SDK adds the permissions it needs to serve and measure ads: the advertising ID (<code>AD_ID</code>) and Android's ad services permissions, plus <code>WAKE_LOCK</code> and <code>FOREGROUND_SERVICE</code> for its background tasks. The Apps do not ask for your camera, microphone, contacts, photos, location or files.</p>
-
-<h2>6. Third-party services</h2>
-<p>The only third-party service in the Apps is Google Mobile Ads (AdMob). No analytics, crash reporting, or social SDKs are included. Spoken callouts use your device's own text-to-speech engine, and no audio or text is sent anywhere.</p>
-
-<h2>7. Changes to this policy</h2>
-<p>Updates will be posted here with a revised effective date. Continued use of the Apps after a change constitutes acceptance.</p>
-
-<h2>8. Contact</h2>
-<p>Questions? Email <a href="mailto:pi.arcade.studios@gmail.com">pi.arcade.studios@gmail.com</a>.</p>
+  <footer>
+    <p><a href="https://chilli-arcade-studios.github.io/chilli-arcade-studios-privacy/">Privacy policy</a>
+      · <a href="mailto:pi.arcade.studios@gmail.com">pi.arcade.studios@gmail.com</a></p>
+    <p>© 2026 Chilli Arcade Studios</p>
+  </footer>
+</main>
 </body>
 </html>
